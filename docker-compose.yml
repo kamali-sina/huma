@@ -1,0 +1,60 @@
+services:
+  decoywebsite:
+    build: 
+      context: ./decoywebsite
+      dockerfile: DecoyWebsiteDockerfile
+    container_name: decoywebsite_container
+    ports:
+      - "8000:8000"
+    depends_on:
+      - redis
+    environment:
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - SP_ADDRESS=http://shadeproxy:8001
+    restart: always
+
+  shadeproxy:
+    build:
+      context: ./shadeproxy
+      dockerfile: ShadeProxyDockerfile
+    container_name: shadeproxy_container
+    ports:
+      - "8001:8001"
+    depends_on:
+      - redis
+    environment:
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - DW_ADDRESS=http://decoywebsite:8000
+    restart: always
+
+  redis:
+    image: redis:7
+    container_name: redis_server
+    ports:
+      - "6379:6379"
+    restart: always
+    volumes:
+      - redis_data:/data
+
+
+  client:
+    build:
+      context: ./client
+      dockerfile: ClientDockerfile
+    container_name: client_app
+    depends_on:
+      - decoywebsite
+      - shadeproxy
+      - redis
+    environment:
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - DW_ADDRESS=http://decoywebsite:8000
+    restart: on-failure
+    command: ["sh", "-c", "sleep 5 && python3 client.py"]
+
+
+volumes:
+  redis_data:

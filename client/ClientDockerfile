@@ -1,0 +1,12 @@
+FROM python:3.11-slim-bookworm
+RUN apt update && apt install make -y
+
+COPY . /
+
+RUN pip install -r requirements.txt
+
+
+
+CMD ["python3", "client.py"]
+# CMD ["python3", "client.py", "throughput"]
+# CMD ["python3", "client.py", "unobservability"]

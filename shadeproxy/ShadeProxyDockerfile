@@ -1,0 +1,12 @@
+FROM python:3.11-slim-bookworm
+RUN apt update && apt install make -y
+
+COPY . /
+
+RUN pip install -r requirements.txt
+
+# WORKDIR shadeproxy
+
+
+CMD ["python3", "shadeproxy.py"]
+# CMD ["make", "reset-run"]

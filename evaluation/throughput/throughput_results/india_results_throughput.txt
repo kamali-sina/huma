@@ -1,0 +1,44 @@
+set DW index size to 1
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q1.jpg for 100 times, took 729.5084528923035 for the huma client.
+. requesting a single time on average took 7.295084528923034, with a std dev of 0.7145130062888378
+. the throughput on average was 179521Bps, with a std of 13685
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q1.jpg for 100 times, took 232.05467343330383 for the benign client.
+. requesting a single time on average took 2.320546734333038, with a std dev of 0.6882650261725136
+. the throughput on average was 583806Bps, with a std of 83916
+
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q2.jpg for 100 times, took 1297.9060084819794 for the huma client.
+. requesting a single time on average took 12.979060084819794, with a std dev of 0.6852705594956535
+. the throughput on average was 247152Bps, with a std of 11411
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q2.jpg for 100 times, took 267.5385112762451 for the benign client.
+. requesting a single time on average took 2.6753851127624513, with a std dev of 0.822228696741541
+. the throughput on average was 1247745Bps, with a std of 177744
+
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q3.jpg for 100 times, took 2494.989064693451 for the huma client.
+. requesting a single time on average took 24.94989064693451, with a std dev of 1.43388725988686
+. the throughput on average was 370513Bps, with a std of 32191
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q3.jpg for 100 times, took 307.208163022995 for the benign client.
+. requesting a single time on average took 3.07208163022995, with a std dev of 0.6376956754658953
+. the throughput on average was 3062370Bps, with a std of 345990
+
+set DW index size to 2
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q1.jpg for 100 times, took 476.70153164863586 for the huma client.
+. requesting a single time on average took 4.767015316486359, with a std dev of 0.8604809127356394
+. the throughput on average was 279220Bps, with a std of 38120
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q2.jpg for 100 times, took 798.497965335846 for the huma client.
+. requesting a single time on average took 7.98497965335846, with a std dev of 0.8253081911988459
+. the throughput on average was 404609Bps, with a std of 40867
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q3.jpg for 100 times, took 1525.3048412799835 for the huma client.
+. requesting a single time on average took 15.253048412799835, with a std dev of 0.8595120659418032
+. the throughput on average was 604857Bps, with a std of 30282
+
+
+set DW index size to 3
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q1.jpg for 100 times, took 555.5887050628662 for the huma client.
+. requesting a single time on average took 5.555887050628662, with a std dev of 0.6994016033246439
+. the throughput on average was 236590Bps, with a std of 21761
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q2.jpg for 100 times, took 573.9484701156616 for the huma client.
+. requesting a single time on average took 5.739484701156616, with a std dev of 0.8803135205704861
+. the throughput on average was 566533Bps, with a std of 59647
+requesting https://cs.uwaterloo.ca/~s4kamali/eval/website-q3.jpg for 100 times, took 1069.1644520759583 for the huma client.
+. requesting a single time on average took 10.691644520759583, with a std dev of 1.270998871811877
+. the throughput on average was 868921Bps, with a std of 72359

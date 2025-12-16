@@ -1,0 +1,12 @@
+FROM python:3.11-slim-bookworm
+RUN apt update && apt install make -y
+
+# WORKDIR decoywebsite
+COPY . /
+# RUN make ready name=server
+RUN pip install -r requirements.txt
+
+
+
+# CMD ["/bin/bash", "/startup-scripts/proxy-boot.sh"]
+CMD ["make", "run"]
